@@ -1,3 +1,4 @@
+<img width="725" height="442" alt="Dashboard-preview" src="https://github.com/user-attachments/assets/c43954fa-d452-4213-b2c9-319b41e309c6" />
 Kenya Retail Mart – Sales Performance Dashboard
 
 Author: Waren Isaac Ndanda | Data Analyst
